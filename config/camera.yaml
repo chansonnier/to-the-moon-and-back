@@ -1,0 +1,184 @@
+smallScreens:
+  fitWidth: 1280
+  fitHeight: 720
+beats:
+  - id: barrierRollCall
+    label: Barrier roll call
+    description: Glides down the gauntlet as the 13 barriers rise, one by one.
+    enabled: true
+    keys:
+      - at: barriers.reveal.start - 0.004
+        base: true
+      - at: barriers.reveal.start + 0.001
+        position:
+          - -17.8
+          - 32.9
+          - 116.6
+        rotation:
+          - -27
+          - -25
+          - -11.8
+        zoom: 16
+      - at: barriers.reveal.end + 0.001
+        position:
+          - -17.8
+          - 32.9
+          - -16.4
+        rotation:
+          - -27
+          - -25
+          - -11.8
+        zoom: 16
+        ease: linear
+      - at: hero.revisit - 0.0015
+        base: true
+  - id: twoRoads
+    label: Two roads
+    description: "Low shot down the divider: express lanes on one side, the gauntlet and its barriers on the other."
+    enabled: false
+    anchor: hero.revisit
+    keys:
+      - at: 0.01
+        base: true
+      - at: 0.018
+        position:
+          - -24
+          - 16.6
+          - 98.3
+        rotation:
+          - -12
+          - 0
+          - 0
+        zoom: 20
+      - at: 0.034
+        position:
+          - -24
+          - 16.6
+          - 78.3
+        rotation:
+          - -12
+          - 0
+          - 0
+        zoom: 22
+        ease: linear
+      - at: 0.043
+        base: true
+  - id: moonReached
+    label: Reaching the moon
+    description: Push-in with a weightless tilt as the odometer passes the moon; scrolling is slowed so the moment is seen.
+    enabled: true
+    anchor: moon.reached
+    keys:
+      - at: -0.007
+        base: true
+      - at: 0
+        zoomBy: 1.45
+        turn:
+          - 0
+          - 0
+          - 5
+      - at: 0.007
+        zoomBy: 1.5
+        turn:
+          - 0
+          - 0
+          - 6
+        ease: linear
+      - at: 0.014
+        base: true
+    speedCap:
+      from: -0.002
+      to: 0.007
+      playbackMultiple: 1.5
+  - id: peakDay
+    label: Peak day
+    description: Straight-down plan view on the busiest day in the data.
+    enabled: true
+    anchor: peak.day
+    keys:
+      - at: -0.01
+        base: true
+      - at: -0.003
+        position:
+          - -12
+          - 100
+          - 0
+        rotation:
+          - -90
+          - 0
+          - 90
+        zoom: 9
+      - at: 0.003
+        position:
+          - -12
+          - 100
+          - 0
+        rotation:
+          - -90
+          - 0
+          - 90
+        zoom: 9.2
+        ease: linear
+      - at: 0.01
+        base: true
+  - id: fundingFlameout
+    label: Funding flameout
+    description: Camera sags and drifts while funding is gone, then snaps forward when the engine relights.
+    enabled: true
+    keys:
+      - at: funding.sputter - 0.004
+        base: true
+      - at: funding.flameout
+        shift:
+          - 0
+          - -5
+          - 0
+        turn:
+          - 3
+          - 0
+          - -4
+        zoomBy: 0.85
+        ease: out
+      - at: funding.reignition - 0.001
+        shift:
+          - 0
+          - -6
+          - 0
+        turn:
+          - 4
+          - 0
+          - -5
+        zoomBy: 0.8
+        ease: linear
+      - at: funding.reignition + 0.002
+        zoomBy: 1.12
+        ease: in
+      - at: funding.reignition + 0.009
+        base: true
+  - id: finale
+    label: Finale
+    description: Push-in at the return home, then a long rise and pull-back to the whole highway over the last cards.
+    enabled: true
+    keys:
+      - at: home.reached - 0.005
+        base: true
+      - at: home.reached + 0.003
+        zoomBy: 1.25
+        turn:
+          - 0
+          - 0
+          - -4
+      - at: home.reached + 0.012
+        base: true
+      - at: story.start + 0.725
+        base: true
+      - at: story.start + 0.78
+        position:
+          - -58.9
+          - 54.4
+          - 69.6
+        rotation:
+          - -38
+          - -28
+          - -14
+        zoom: 6

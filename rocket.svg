@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Favicon. index.html has always declared /rocket.svg but the file was
+       never there, so every load 404'd twice: once for the icon, once for the
+       browser's /favicon.ico fallback. Drawn to match the MoonBar rocket. -->
+  <rect width="32" height="32" fill="#0a0a0f"/>
+  <!-- exhaust -->
+  <path d="M16 23c-1.6 1.8-2.4 3.8-2.4 6 1-.7 1.8-1.6 2.4-2.7.6 1.1 1.4 2 2.4 2.7 0-2.2-.8-4.2-2.4-6z" fill="#ff8c1a"/>
+  <path d="M16 23c-.8 1.2-1.2 2.5-1.2 3.9.5-.5.9-1.1 1.2-1.8.3.7.7 1.3 1.2 1.8 0-1.4-.4-2.7-1.2-3.9z" fill="#ffd93d"/>
+  <!-- fins -->
+  <path d="M11.4 20.4 8.6 23v-4.2l2.8-2.2zM20.6 20.4 23.4 23v-4.2l-2.8-2.2z" fill="#c0392b"/>
+  <!-- body -->
+  <path d="M16 2c3 3.2 4.6 7.4 4.6 12v7.2h-9.2V14C11.4 9.4 13 5.2 16 2z" fill="#e8e8ea"/>
+  <!-- window -->
+  <circle cx="16" cy="11.5" r="2.4" fill="#4d96ff"/>
+  <circle cx="16" cy="11.5" r="1.2" fill="#a8d8ff"/>
+</svg>

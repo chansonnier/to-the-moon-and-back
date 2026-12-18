@@ -1,0 +1,59 @@
+PROJECT HAIL SAMARITAN — how to open this
+=========================================
+
+This folder is the whole thing. No internet required.
+
+You can keep it ANYWHERE: Desktop, Documents, a USB stick. You can rename it.
+Nothing here needs to be at the top of your drive.
+
+
+RUN IT
+------
+
+  macOS / Linux     open a terminal in this folder and run:
+
+                        bash serve.sh
+
+  Windows           double-click  serve.bat
+
+Then open   http://localhost:8000   in your browser.
+
+Press Ctrl-C in the terminal to stop it. If port 8000 is busy, pass another:
+"bash serve.sh 9000".
+
+
+WHY NOT JUST DOUBLE-CLICK index.html?
+-------------------------------------
+
+You'll get a blank page. The visualization loads its data (55,000+ trips), its
+text and its audio as separate files, and browsers refuse to let a page opened
+from your hard drive (file://) read other files that way. It needs a web
+server, even a local one. That's all serve.sh is.
+
+
+IF YOU SEE A LIST OF FILE NAMES INSTEAD OF THE PAGE
+---------------------------------------------------
+
+The server is pointed one folder too high up. Use serve.sh / serve.bat, which
+always serve the folder they sit in. If you're running the server by hand, it
+must be pointed at THIS folder — the one containing index.html:
+
+    python3 -m http.server 8000 --directory /full/path/to/this/folder
+
+Opening http://localhost:8000/<foldername>/ will not work: the page title will
+appear in the browser tab and then nothing will load. That's the giveaway.
+
+
+TROUBLE
+-------
+
+  "python3: command not found"
+      macOS: install from python.org, or use Node instead:  npx serve .
+      Linux: sudo apt install python3
+
+  Page loads but there's no sound
+      Click "Play with sound" at the very start. Browsers block audio until
+      you click something — scrolling doesn't count.
+
+  Blank page, terminal shows 404s for /assets/...
+      See the section above; the server is pointed at the wrong folder.

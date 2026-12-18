@@ -1,0 +1,112 @@
+master:
+  volume: 0.8
+  musicVolume: 0.6
+  sfxVolume: 1
+music:
+  file: /audio/music-love-aside.mp3
+  startAt: ignition.start + 8
+  volume: 1
+  loop: true
+  clipStart: 0
+  clipEnd: 162.3
+  loopCrossfade: 0
+  fadeIn: 0
+  fadeOut: 0
+cues:
+  - id: vhs-insert
+    file: /audio/vhs-insert.mp3
+    at: rewind.start - 0.002p
+    volume: 3
+  - id: vhs-hum
+    file: /audio/vhs-hum.mp3
+    at: rewind.start + 0.45
+    volume: 2.5
+    loop: true
+    fadeIn: 0.3
+    clipStart: 1
+    clipEnd: 9
+    stopAt: rewind.end
+    fadeOut: 0.4
+  - id: vhs-end
+    file: /audio/vhs-end.mp3
+    at: rewind.end - 0.002p
+    volume: 1
+    fadeOutStart: 7
+    fadeOut: 3
+  - id: car-ignition
+    file: /audio/car-ignition-sounds.mp3
+    at: ignition.start
+    volume: 1
+    clipEnd: 8
+    fadeOutStart: 6.4
+    fadeOut: 0.6
+  - id: seatbelts
+    file: /audio/seatbelts.mp3
+    at: ignition.start + 2.0
+    volume: 1.2
+  - id: radio-tuning
+    file: /audio/radio-tuning.mp3
+    at: ignition.start + 5.4
+    volume: 1
+    clipEnd: 3
+    fadeIn: 0.6
+    fadeOut: 0.5
+  - id: rocket-engine
+    file: /audio/artemis-II-launch-engine-sound.mp3
+    trigger: hover:ship
+    volume: 1
+    loop: true
+    clipStart: 2
+    clipEnd: 12
+    fadeIn: 0.35
+    fadeOut: 0.5
+shockwave:
+  moon:
+    enabled: true
+    volume: 0.5
+    waveform: sine
+    startHz: 880
+    endHz: 220
+    partials:
+      - 1
+      - 2.76
+      - 5.4
+      - 8.9
+    partialGains:
+      - 1
+      - 0.55
+      - 0.32
+      - 0.18
+    filterStartHz: 6000
+    filterEndHz: 400
+    filterQ: 1
+    glide: 0.02
+    impact: true
+    impactVolume: 0.8
+    padEnabled: false
+  earth:
+    enabled: true
+    volume: 0.55
+    waveform: triangle
+    startHz: 110
+    endHz: 440
+    partials:
+      - 1
+      - 2
+      - 3
+    partialGains:
+      - 1
+      - 0.45
+      - 0.22
+    filterStartHz: 500
+    filterEndHz: 4500
+    filterQ: 3
+    glide: 0.02
+    impact: true
+    impactVolume: 1
+    padEnabled: true
+    padRatios:
+      - 1
+      - 1.25
+      - 1.5
+    padVolume: 0.35

@@ -1,0 +1,341 @@
+prologue:
+  heroTripId: 9d0d716cef0c
+  heroLane: 30
+  storyStart: 0.22
+  timeline:
+    - scroll: 0
+      time: hero.spawn+0.10
+    - scroll: 0.032
+      time: hero.transport+0.05
+    - scroll: 0.05
+      time: hero.gate[0]+0.05
+    - scroll: 0.065
+      time: hero.gate[1]+0.05
+    - scroll: 0.08
+      time: hero.gate[2]+0.05
+    - scroll: 0.095
+      time: hero.gate[3]+0.05
+    - scroll: 0.11
+      time: hero.gate[4]+0.05
+    - scroll: 0.125
+      time: hero.gate[5]+0.05
+    - scroll: 0.14
+      time: hero.gate[6]+0.05
+    - scroll: 0.158
+      time: hero.exit
+    - scroll: 0.165
+      time: hero.exit
+      ease: hold
+    - scroll: 0.198
+      time: 0
+      ease: rewind
+    - scroll: 0.22
+      time: 0
+      ease: hold
+    - scroll: 1
+      time: timeline.end
+  narratives:
+    - at: 0.008
+      scrollZone: 0.004
+      plateauZone: 0.008
+      text: |-
+        *{heroDate}, {heroTime}*^[The date, time, distance and fare are changed to protect the rider's privacy. Her barriers are real.]*, somewhere in Texas,* **someone needs healthcare they cannot reach**.
+
+        The clinic is free, but it's 11 miles away, and for them, that might as well be on the moon.
+    - at: 0.032
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: |-
+        The first barrier is *the trip itself*.
+
+        No car, no bus route, no $20 to spare.
+
+        So the clinic **hails a ride**, at no cost to them or the patient.
+    - at: 0.05
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: Ethnic minority status. Language gaps and discrimination make care **harder to find, and harder to trust**.
+    - at: 0.065
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: Gender minority status. Medicine was largely built and tested *on men*^[Federal law did not require NIH-funded clinical research to include women until the NIH Revitalization Act of 1993 (Pub. L. 103-43; 42 U.S.C. § 289a-2).]. When your symptoms are seen as exaggeration, you learn to *wait* until they cannot be.
+    - at: 0.08
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: |-
+        Unemployment. Without healthcare through employment, very few alternatives exist.
+
+        Care at the clinic is free, but *getting there* is not, plus the day already belongs to the job hunt.
+    - at: 0.095
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: |-
+        Less than a high-school education. Subsidized healthcare must still be *applied for*.
+
+        Means tests, insurance markets, patient portals: all written for someone who finished school, and none of them are optional.
+    - at: 0.11
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: Poverty. Health competes with rent, groceries, power, childcare... and health is the *only* one of them that can be **postponed**.
+    - at: 0.125
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: "No health insurance. Every symptom becomes a math problem: *what is all of this going to cost me?*"
+    - at: 0.14
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: Food insecurity. ***Take with food***, says the label on the meds, but food is the half that ***no*** prescription covers.
+    - at: 0.158
+      scrollZone: 0.003
+      plateauZone: 0.004
+      text: "***At least*** seven barriers between her and her health, each making the others worse. She broke through every one of them, and received the care she needed."
+    - at: 0.172
+      scrollZone: 0.004
+      plateauZone: 0.003
+      text: This is the story of {trips} trips like this one. Rewind to June 2021, where it all began.
+    - at: hero.revisit
+      scrollZone: 0.005
+      plateauZone: 0.007
+      text: "{heroDate} — remember this ride? The trip you followed at the start passes right here, one among thousands."
+  camera:
+    - progress: 0
+      follow: hero
+      offset:
+        - -6
+        - 8
+        - 30
+      position:
+        - -1.84
+        - -2.5
+        - 75.3
+      rotation:
+        - -14.8
+        - -11.2
+        - -2.9
+      zoom: 35.11
+    - progress: 0.15
+      follow: hero
+      offset:
+        - -6
+        - 8
+        - 30
+      position:
+        - -30.78
+        - 35.09
+        - 59.43
+      rotation:
+        - -14.8
+        - -11.2
+        - -2.9
+      zoom: 35.11
+    - progress: 0.163
+      follow: hero
+      offset:
+        - -6
+        - 14
+        - 40
+      position:
+        - -30.78
+        - 35.09
+        - 59.43
+      rotation:
+        - -20
+        - -18
+        - -7
+      zoom: 16
+    - progress: 0.178
+      position:
+        - -39.44
+        - 17.32
+        - 111.4
+      rotation:
+        - -8.3
+        - 5.5
+        - 0.8
+      zoom: 27.17
+    - progress: 0.198
+      position:
+        - -39.44
+        - 17.32
+        - 123.4
+      rotation:
+        - -8.3
+        - 5.5
+        - 0.8
+      zoom: 27.17
+explainers:
+  expressLane:
+    title: Why no barriers here?
+    text: Not every rider had the time or energy to share their demographics, and collecting that information is hard work, so clinics couldn't gather it for every single ride. These lanes carry those rides. Their barriers were just as real; they simply weren't recorded, so none are drawn.
+narratives:
+  - at: 0
+    text: Welcome to ‘*Project Hail Samaritan*’, a journey to the moon and back, driven entirely in free healthcare access rides.
+  - at: 0.043
+    scrollZone: 0.007
+    plateauZone: 0.006
+    text: "Each car is based on data from a real trip someone took for healthcare.^[To protect riders' privacy, times of day are invented, locations are shown at the clinic, and each ride's purpose and barriers are swapped with another ride from the same month (miles and fare: from the same day). Every total and percentage is unchanged. The ride the story opens with keeps its own barriers, but not its own date, time, clinic, distance or fare.]"
+  - at: 0.08
+    scrollZone: 0.007
+    plateauZone: 0.007
+    text: In the U.S., 5.8 million people miss medical care every year simply because they lack a reliable way to get to an appointment.
+  - at: hero.revisit - 0.033
+    text: The road is roughest for patients of Free and Charitable Clinics. They face many other barriers to healthcare, and a free clinic *can* break those barriers, *if* its patients can get there.
+  - at: hero.revisit + 0.0235
+    scrollZone: 0.005
+    plateauZone: 0.007
+    text: These nonprofit clinics treat people the system has priced out, ***and*** provide a complete 'medical home,' offering everything from primary care and dentistry to pharmacy services and behavioral health.
+  - at: 0.25
+    text: All that expertise, but free care is only free once you arrive. Getting there costs money, hours and energy, and for years nobody was funding that half of it.
+  - at: 0.3
+    text: To solve this, **Sostento** secured funding from LISC to pilot a program that removes the cost and technology barriers of ridesharing.
+  - at: 0.35
+    text: The program evolved rapidly, transitioning in September 2023 to an initiative called 'Rides for Health Equity' to cover all primary, specialty, and other medical needs.
+  - at: 0.4
+    text: It turns out most people weren't skipping appointments. They just couldn't get there. At clinics like Atlanta's Good Samaritan Health Center, no-shows dropped by as much as 40%.
+  - at: 0.45
+    text: Over {primaryCarePct}% of all trips are for primary care, rising to {primaryCarePctPostCovid}% since COVID-19 rides ended in {covidRidesEnded}, preventing minor issues from becoming emergencies.
+  - at: 0.5
+    text: Another 11% of trips take patients to specialists, providing access to x-rays, imaging, and complex procedures that were previously out of reach.
+  - at: 0.55
+    text: One ride took a patient to dialysis every week; without this reliable trip, her family would have to choose between a job and a life-saving treatment.
+  - at: funding.gap
+    scrollZone: 0.009
+    plateauZone: 0.008
+    text: In October 2024, the program's funding **briefly ran out**, and the rides all but stopped, until new funding *relit the engine* six weeks later.
+  - at: 0.65
+    text: Another ride helped a patient with limited vision reach cancer specialists an hour away for critical chemotherapy.
+  - at: 0.7
+    text: In Virginia, peer recovery coaches used the ride-along time in the rideshare car to provide counseling for patients in the middle of a crisis.
+  - at: 0.75
+    text: Somewhere in all this traffic is at least one ride that helped deliver a healthy baby.
+  - at: 0.8
+    text: The program is a lifeline for chronic disease management, helping thousands stay on track with diabetes and hypertension treatments.
+  - at: 0.85
+    text: It also supports recovery and mental health, taking patients to detox facilities and behavioral health appointments.
+  - at: 0.9
+    text: The barriers you see on the highway represent the real challenges these patients face—poverty, lack of insurance, disability, and more.
+  - at: 0.95
+    text: With {trips} trips completed, a small network of {clinics} clinics has proven that a simple ride can change the trajectory of a person's life.
+  - at: 1
+    text: Thank you for riding along. Over this trip to the moon and back, you have watched {barriers} barriers break, and thousands of real people reach the care they needed and deserve.
+camera:
+  - progress: 0
+    position:
+      - -39.44
+      - 17.32
+      - 111.4
+    rotation:
+      - -8.3
+      - 5.5
+      - 0.8
+    zoom: 27.17
+  - progress: 0.07
+    position:
+      - -39.44
+      - 17.32
+      - 111.4
+    rotation:
+      - -8.3
+      - 5.5
+      - 0.8
+    zoom: 27.17
+  - progress: 0.08
+    position:
+      - -32
+      - 25.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 8.1
+  - progress: hero.revisit-0.00081
+    position:
+      - -32
+      - 25.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 8.1
+  - progress: hero.revisit
+    follow: hero
+    offset:
+      - -6
+      - 8
+      - 30
+    position:
+      - -1.84
+      - -2.5
+      - 75.3
+    rotation:
+      - -14.8
+      - -11.2
+      - -2.9
+    zoom: 35.11
+  - progress: hero.revisit+0.00497
+    follow: hero
+    offset:
+      - -6
+      - 8
+      - 30
+    position:
+      - -30.78
+      - 35.09
+      - 59.43
+    rotation:
+      - -14.8
+      - -11.2
+      - -2.9
+    zoom: 35.11
+  - progress: hero.revisit+0.00855
+    position:
+      - -32
+      - 25.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 8.1
+  - progress: 0.25
+    position:
+      - -37
+      - 25.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 8.1
+  - progress: 0.5
+    position:
+      - -32
+      - 23.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 7.7
+  - progress: 0.75
+    position:
+      - -32
+      - 25.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 8.1
+  - progress: 1
+    position:
+      - -32
+      - 30.8
+      - 50
+    rotation:
+      - -27
+      - -25
+      - -11.8
+    zoom: 9.3
